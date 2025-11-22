@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    *{
+        text-transform: capitalize;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    header{
+        height: 30%;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    img{
+        height: 5rem;
+        width: 5rem;
+    }
+    h1{
+        display: inline;
+    }
+    main{
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        height: 80vh;
+        width: 100%;
+        padding: 5rem;   
+     }
+    input{
+        margin: 1rem 2rem;
+        padding: 1rem 3.5rem;
+        border-radius: 2rem;
+        border: none;
+        border-bottom: 2px solid rgb(11, 98, 50);
+    }
+    i{
+        color: rgb(11, 98, 50);
+    }
+    select{
+        padding: 0.5rem 2rem;
+    }
+    button{
+        margin: 1rem;
+        border: none;
+        padding: 0.7rem 2.5rem;
+        border-radius: 0.2rem;
+        background-color: rgb(11, 98, 50);
+        transition: background 180ms ease, color 180ms ease, transform 180ms ease
+    }
+    button:hover{
+        background-color: rgb(8, 72, 36);
+    }
+    .imagepart{
+        border: 2px solid rgb(11, 98, 50);
+        border-radius: 5px;
+        padding: 0.2rem;
+        width: 30%;
+        
+    }
+    .imagepart input{
+        border: none;
+    }
+</style>
+
+<body>
+     <header>
+    <img src="logo.png" alt="logo"><h1>online voting system</h1><br>
+    <h3>registration</h3>
+     </header>
+     <main>
+        <form action="/coding/voting/api/register.php" method="post" enctype="multipart/form-data">
+       <i class="ri-user-fill"></i> <input type="text" name="name" placeholder="name">
+        <i class="ri-smartphone-line"></i><input type="number" name="mobile" placeholder="mobile number"><br>
+       <i class="ri-lock-2-fill"></i> <input type="password" name="password" placeholder="password">
+        <i class="ri-lock-2-fill"></i><input type="password" name="cpassword" placeholder="confirm password"><br>
+        <i class="ri-map-pin-fill"></i><input type="text" name="address" placeholder="address"><br>
+       <center>
+        <div class="imagepart">
+         upload photo:<input type="file" name="photo"><br>
+       </div>
+       </center>
+       select role: <select name="role">
+            <option value="1">voter</option>
+            <option value="2">group</option>
+        </select><br>
+        <button type="submit">register</button><br>
+        already regestired? :<a href="../index.html">login here</a>
+    </form>
+     </main>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>voting</title>
+</head>
+<style>
+    *{
+        text-transform: capitalize;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    #header{
+        height: 30%;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    img{
+        height: 5rem;
+        width: 5rem;
+        
+    }
+    h1{
+        display: inline;
+    }
+    #main{
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        height: 80vh;
+        width: 100%;
+        padding: 5rem;   
+     }
+    input{
+        margin: 1rem 2rem;
+        padding: 1rem 3.5rem;
+        border-radius: 2rem;
+        border: none;
+        border-bottom: 2px solid rgb(11, 98, 50);
+    }
+    select{
+        padding: 0.5rem 2rem;
+    }
+    button{
+        margin: 1rem;
+        border: none;
+        padding: 0.7rem 2.5rem;
+        border-radius: 0.2rem;
+        background-color: rgb(11, 98, 50);
+        transition: background 180ms ease, color 180ms ease, transform 180ms ease
+    }
+    button:hover{
+        background-color: rgb(8, 72, 36);
+    }
+</style>
+<body>
+<div id="header">
+    <img src="logo.png" alt="logo">
+    <h1>online voting system</h1>
+    <br>
+</div>
+<div id="main">
+    <form action="../voting/api/login.php" method="post">
+        <h3>login</h3>
+        <input type="phone" name="number" placeholder="enter mobile number"><br>
+        <input type="password" name="password" placeholder="enter password"> <br>
+        <select name="role">
+            <option value="1">voter</option>
+            <option value="2">group</option>
+        </select><br><br>
+        <button type="submit">login</button><br>
+        new user?<a href="routes/register.html"> register here</a>
+    </form>
+</div>
+  
+</body>
+</html>
